@@ -6,7 +6,7 @@ Built for daily use at an auto parts store running Google Ads and marketplace ca
 
 ## How it works
 
-- Enter your target **ROAS (%)** — the field "Porcentagem gasta por venda" auto-fills with the equivalent ad spend per sale (and vice versa: the two fields convert in both directions).
+- Enter your target **ROAS (%)**: the field "Porcentagem gasta por venda" auto-fills with the equivalent ad spend per sale (and vice versa: the two fields convert in both directions).
 - Enter the current product price.
 - The calculator returns the new price that keeps your margin intact after paying for ads:
 
@@ -18,7 +18,7 @@ Example: with a ROAS of 500% (ads take 16.67% of revenue), a product sold at R$ 
 
 ## Stack
 
-Plain HTML, CSS and JavaScript — no dependencies, no build. Open `index.html` in a browser and use it.
+Plain HTML, CSS and JavaScript. No dependencies, no build. Open `index.html` in a browser and use it.
 
 ---
 
